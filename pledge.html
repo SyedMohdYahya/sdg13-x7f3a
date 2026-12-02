@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang='en'>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="Pledge to save out planet">
+		<meta name="author" content="Abdul Qadir">
+		<title>Degrees of Impact</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<script src="js/external.js"></script>
+		<script src="js/nav.js" defer></script>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<div class ="navigation">
+			<nav>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="preventive-measures.html">Preventive Measures</a></li>
+					<li><a href="climate-impact.html">Climate Change Impact</a></li>
+					<li><a href="pledge.html">Take Action Pledge</a></li>
+					<li><a href="gallery.html">Our Planet Gallery</a></li>
+				</ul>
+			</nav>
+		</div>	
+		<h1>Take Action Pledge</h1>
+		<h2>By Abdul Qadir Naveed</h2>
+		<hr>
+		<form name="RegForm" onsubmit="return validateForm()">
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="Name" placeholder="John Doe"/>
+				<span id="name-error"></span>
+			</p>
+			<p>
+				<label for="phone">Phone:</label>
+				<input type="tel" id="phone" name="Phone" placeholder="+353"/>
+				<span id="phone-error"></span>
+			</p>
+			<p>
+				<label for="action">First Action:</label>
+				<select id="action" name="Action">
+					<option value="" >Choose one</option>
+					<option value="Walk">Walk more</option>
+					<option value="Recycle">Recycle more</option>
+					<option value="Energy">Waste less energy</option>
+					<option value="Transport">Use public transport</option>
+				</select>
+				<span id="action-error"></span>
+			</p>
+			<p>
+				<label for="email">Email:</label>
+				<input type="email" id="email" name="Email" placeholder="Johndoe@gmail.com"/>
+				<span id="email-error"></span>
+			</p>
+			<input type="checkbox" id="terms" name="terms" value="agree">
+			<label for="terms">I pledge to reduce my carbon footprint and help fight climate change.</label>
+			<span id="terms-error"></span>
+			<br>
+			<button type="submit" class="submit">Submit Form</button>
+
+		</form>
+	</body>
+</html>
